@@ -29,6 +29,10 @@ Notes live under `notes/`, one folder per topic.
 
 - [Norwegian Book Notes](notes/norwegian-book/README.md): chapter/section notes from the Norwegian book *Etterisolering av småhus* (retrofit insulation of small houses): page pictures, Norwegian text, English translation, and Q&A
 
+### Contractors
+
+- [Construction Companies near Drammen](notes/contractors/drammen-construction-companies.md): construction companies that look good, for future jobs
+
 ### Videos
 
 - [Useful YouTube Videos](notes/videos/youtube-videos.md): video links grouped by topic (roof, insulation, retrofitting, windows, reinforcing load-bearing beams, basement)
