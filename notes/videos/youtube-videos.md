@@ -34,3 +34,4 @@ Video links, grouped by the same topics as the notes. A video can appear under m
 ## Sound Insulation
 
 - [Don't Waste Your Money on Rockwool Safe N Sound](https://www.youtube.com/watch?v=p84hhpdVyxE), SPYS Designs | Soundproof Your Studio (English): whether Rockwool Safe'n'Sound is worth it for soundproofing. See [Sound Insulation](../sound-insulation/sound-insulation.md).
+- [BEST Way to Soundproof a Ceiling - That Actually Works!](https://www.youtube.com/watch?v=Ebv-Vudmye4), Soundproof Guide (English): how to soundproof a ceiling.
