@@ -17,6 +17,10 @@ Notes live under `notes/`, one folder per topic.
 
 - [Insulation](notes/insulation/insulation.md): insulation for walls and roofs: materials and moisture terms, and the wind barrier membrane
 
+### Sound Insulation
+
+- [Sound Insulation](notes/sound-insulation/sound-insulation.md): soundproofing walls, floors and ceilings (lydisolering)
+
 ### Basement
 
 - [Basement: Retrofit Insulation and Moisture Protection](notes/basement/basement-insulation-moisture.md): how to keep a basement dry and insulate it before using it as living space (video summary)
@@ -35,4 +39,4 @@ Notes live under `notes/`, one folder per topic.
 
 ### Videos
 
-- [Useful YouTube Videos](notes/videos/youtube-videos.md): video links grouped by topic (roof, insulation, retrofitting, windows, reinforcing load-bearing beams, basement)
+- [Useful YouTube Videos](notes/videos/youtube-videos.md): video links grouped by topic (roof, insulation, retrofitting, windows, reinforcing load-bearing beams, basement, sound insulation)

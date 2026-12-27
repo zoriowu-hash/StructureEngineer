@@ -30,3 +30,7 @@ Video links, grouped by the same topics as the notes. A video can appear under m
 ## Basement
 
 - [PROFFPRATEN: Kjeller og fukt (med Trond Bøhlerengen fra SINTEF)](https://www.youtube.com/watch?v=TA63vPSUsIU), Isola Norge (Norwegian): basement moisture protection and insulation: surface water, drainage, dimpled membranes, floors and wet rooms. Summary: [Basement: Retrofit Insulation and Moisture Protection](../basement/basement-insulation-moisture.md).
+
+## Sound Insulation
+
+- [Don't Waste Your Money on Rockwool Safe N Sound](https://www.youtube.com/watch?v=p84hhpdVyxE), SPYS Designs | Soundproof Your Studio (English): whether Rockwool Safe'n'Sound is worth it for soundproofing. See [Sound Insulation](../sound-insulation/sound-insulation.md).
